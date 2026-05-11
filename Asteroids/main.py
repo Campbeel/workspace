@@ -1,7 +1,10 @@
 import pygame
+from constants.py import *
 
 def main():
     print("Starting Asteroids with pygame version: " + pygame.version.ver)
+
+    print(f"Screen width: {SCREEN_WIDTH} \n Screen height: {SCREEN_HEIGHT}")
 
 
 if __name__ == "__main__":
